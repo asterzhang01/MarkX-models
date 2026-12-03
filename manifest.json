@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "provider": "whisper.cpp",
+  "release": "whisper-v1",
+  "generatedAt": "2026-12-03T02:05:00Z",
+  "models": [
+    {
+      "id": "whisper-tiny",
+      "label": "Whisper Tiny",
+      "file": "ggml-tiny.bin",
+      "url": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/ggml-tiny.bin",
+      "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+      "size": 77691713,
+      "format": "ggml",
+      "quantization": "f16",
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp",
+      "licenseUrl": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/LICENSE-whisper.txt"
+    },
+    {
+      "id": "whisper-base",
+      "label": "Whisper Base",
+      "file": "ggml-base.bin",
+      "url": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/ggml-base.bin",
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "size": 147951465,
+      "format": "ggml",
+      "quantization": "f16",
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp",
+      "licenseUrl": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/LICENSE-whisper.txt"
+    },
+    {
+      "id": "whisper-small",
+      "label": "Whisper Small",
+      "file": "ggml-small.bin",
+      "url": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/ggml-small.bin",
+      "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+      "size": 487601967,
+      "format": "ggml",
+      "quantization": "f16",
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp",
+      "licenseUrl": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/LICENSE-whisper.txt"
+    },
+    {
+      "id": "whisper-large-v3-turbo-q5",
+      "label": "Whisper Large v3 Turbo (q5)",
+      "file": "ggml-large-v3-turbo-q5_0.bin",
+      "url": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/ggml-large-v3-turbo-q5_0.bin",
+      "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+      "size": 574041195,
+      "format": "ggml",
+      "quantization": "q5_0",
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp",
+      "licenseUrl": "https://github.com/asterzhang01/MarkX-models/releases/download/whisper-v1/LICENSE-whisper.txt"
+    }
+  ]
+}
